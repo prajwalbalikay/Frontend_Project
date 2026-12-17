@@ -1,0 +1,33 @@
+body{
+    
+     font-family: Arial, Helvetica, sans-serif;
+     text-align: center;
+    
+          
+}
+.id{
+    width: 240px;
+    background-color: antiquewhite;
+    border-radius: 20px;
+    margin: 50px auto;
+    padding: 20px;
+    border-top: 800px solid orangered;
+    box-shadow: 3px 3px 10px ;
+    border: 20px;
+    border-top: 80pX solid red;
+    
+
+    
+    
+}
+img{
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    border: 3px solid gray;
+    margin: -60px auto auto;
+}
+
+
+
+
